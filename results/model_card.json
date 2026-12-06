@@ -1,0 +1,82 @@
+{
+  "seed": 100,
+  "train_rows": 117274,
+  "test_rows": 71139,
+  "train_positive_rate": 0.0045534389549260704,
+  "test_positive_rate": 0.0030222522104612097,
+  "stage1_rounds": 592,
+  "stage2_rounds": 597,
+  "importance_top15": {
+    "cash_out_share_28": 0.4668,
+    "new_cp_share_7": 0.4365,
+    "log_in_7": 0.4224,
+    "log_out_7": 0.3495,
+    "turnover_vs_declared": 0.3071,
+    "account_age_days": 0.2999,
+    "internal_inflow_share_28": 0.2912,
+    "in_vs_history": 0.2779,
+    "peer_z_in_28": 0.2538,
+    "out_vs_history": 0.246,
+    "log_in_28": 0.2396,
+    "log_declared_turnover": 0.2334,
+    "nbr_quick_out_mean": 0.224,
+    "nbr_score_max": 0.2177,
+    "flow_through_28": 0.2165
+  },
+  "psi_score": 0.002179295308952679,
+  "psi_features": {
+    "cash_out_share_28": 0.0008,
+    "new_cp_share_7": 0.0341,
+    "log_in_7": 0.0025,
+    "log_out_7": 0.0013,
+    "turnover_vs_declared": 0.0046,
+    "account_age_days": 0.0037,
+    "internal_inflow_share_28": 0.0023,
+    "in_vs_history": 0.0197,
+    "peer_z_in_28": 0.0063,
+    "out_vs_history": 0.0013,
+    "log_in_28": 0.0055,
+    "log_declared_turnover": 0.0002,
+    "nbr_quick_out_mean": 0.0004,
+    "nbr_score_max": 0.0061,
+    "flow_through_28": 0.0039
+  },
+  "calibration_test": [
+    {
+      "bin": "0.00-0.01",
+      "rows": 70844,
+      "mean_score": 1.567896152663883e-05,
+      "observed_rate": 0.00022584834283778443
+    },
+    {
+      "bin": "0.01-0.05",
+      "rows": 62,
+      "mean_score": 0.023589263721379174,
+      "observed_rate": 0.14516129032258066
+    },
+    {
+      "bin": "0.05-0.20",
+      "rows": 32,
+      "mean_score": 0.10601543933077714,
+      "observed_rate": 0.1875
+    },
+    {
+      "bin": "0.20-0.50",
+      "rows": 24,
+      "mean_score": 0.33838699347452533,
+      "observed_rate": 0.625
+    },
+    {
+      "bin": "0.50-0.80",
+      "rows": 17,
+      "mean_score": 0.6635420395124414,
+      "observed_rate": 0.8823529411764706
+    },
+    {
+      "bin": "0.80-1.00",
+      "rows": 160,
+      "mean_score": 0.9777099244224294,
+      "observed_rate": 0.9625
+    }
+  ]
+}

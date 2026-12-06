@@ -1,0 +1,241 @@
+account_id,week,score,rank,case_id,reason_summary
+11143,27,0.9999968092268533,0,27-12163,Linked to risky accounts; New counterparties; High inflow
+9235,27,0.9999822140706514,1,27-12156,Linked to risky accounts; Inflow spike; New counterparties
+3138,27,0.9999634318601159,2,27-3138,Linked to risky accounts; High-risk jurisdictions; High inflow
+12157,27,0.9999504247185365,3,27-12159,Linked to risky accounts; Inflow spike; High inflow
+12159,27,0.9999068278927999,4,27-12159,Linked to risky accounts; Inflow spike; High-risk jurisdictions
+12163,27,0.9997485222532397,5,27-12163,Linked to risky accounts; High-risk jurisdictions; Outflow spike
+906,27,0.999505977127262,6,27-906,Cash share rising; Many credits; Cash intensive
+12160,27,0.9993244150557831,7,27-12163,Linked to risky accounts; Outflow spike; High-risk jurisdictions
+3010,27,0.9992414582110346,8,27-3138,Linked to risky accounts; Inflow spike; High inflow
+1656,27,0.9992069819699889,9,27-9039,Linked to risky accounts; High inflow; Pass-through counterparties
+8279,27,0.9989909682986242,10,27-11384,Cash share rising; Many credits; High outflow
+12152,27,0.9784049936975855,11,27-12152,Linked to risky accounts; Inflow spike; High inflow
+9039,27,0.9234921697993893,12,27-9039,Cash share rising; Many credits; High outflow
+2655,27,0.910523342423387,13,27-2655,Cash share rising; Many credits; High outflow
+12167,27,0.8631495119420354,14,27-12167,High-risk jurisdictions; Inflow spike; High inflow
+12156,27,0.858931177463519,15,27-12156,Linked to risky accounts; Outflow spike; New account
+12151,27,0.8501949552760755,16,27-12152,Linked to risky accounts; New counterparties; New account
+2738,27,0.7906624285367932,17,27-12152,Linked to risky accounts; Round-tripping; New counterparties
+618,27,0.6835680359690575,18,27-3108,Cash share rising; High outflow; Pass-through
+6244,27,0.5626759773368507,19,27-6244,Cash share rising; Many credits; Cash intensive
+5423,27,0.34065946992510315,20,27-11384,Linked to risky accounts; Unusual for peers; Pass-through counterparties
+12129,27,0.2880981443196132,21,27-12129,Round amounts; High outflow; Wire activity
+877,27,0.24978035466828674,22,27-877,Inflow spike; New counterparties; Unusual for peers
+6827,27,0.14565731609622345,23,27-12159,Linked to risky accounts; Round-tripping; Funds from new accounts
+3823,27,0.14063273007637936,24,27-3823,High-risk jurisdictions; Wire activity; Round-tripping
+7242,27,0.10718774562437101,25,27-7242,High-risk jurisdictions; Unusual for peers; High outflow
+11384,27,0.051454891935532314,26,27-11384,Linked to risky accounts; Inflow spike; Wire activity
+9105,27,0.03950757925988217,27,27-9105,Unusual for peers; New account; New counterparties
+8321,27,0.028216565484889166,28,27-8321,High inflow; Unusual for peers; Above declared profile
+3108,27,0.026512516105021946,29,27-3108,Linked to risky accounts; Wire activity; New counterparties
+9412,28,0.9999082184735092,0,28-12169,Linked to risky accounts; Inflow spike; New counterparties
+4679,28,0.999821031758804,1,28-12169,Linked to risky accounts; New counterparties; Inflow spike
+12166,28,0.9995641903357156,2,28-12166,Linked to risky accounts; High inflow; Inflow spike
+12168,28,0.9994777877672522,3,28-12169,Linked to risky accounts; New counterparties; Inflow spike
+8638,28,0.9993577316779623,4,28-12169,Linked to risky accounts; New counterparties; Inflow spike
+12169,28,0.9992724467015067,5,28-12169,Linked to risky accounts; Inflow spike; New counterparties
+8887,28,0.9980703632147901,6,28-12169,Linked to risky accounts; New counterparties; Inflow spike
+12164,28,0.9001950996618053,7,28-12164,High-risk jurisdictions; Inflow spike; High inflow
+866,28,0.8437234712670365,8,28-866,Linked to risky accounts; Inflow spike; High inflow
+12154,28,0.1971069454513516,9,28-12154,Linked to risky accounts; Inflow spike; New account
+12153,28,0.05125095959188127,10,28-12154,High-risk jurisdictions; Linked to risky accounts; High outflow
+11307,28,0.02812302610450301,11,28-11307,Unusual for peers; Inflow spike; High inflow
+7664,28,0.027255183536384276,12,28-7664,Linked to risky accounts; Inflow spike; High outflow
+9829,28,0.022163720579853958,13,28-9829,High inflow; Inflow spike; Round amounts
+10521,28,0.021022182685373047,14,28-10521,High inflow; Inflow spike; Cash share rising
+2566,28,0.02101381118198703,15,28-2566,Cash share rising; High outflow; Inflow spike
+12158,28,0.012933175692724458,16,28-12158,Linked to risky accounts; New account; Round amounts
+6901,28,0.009992492562785856,17,28-6901,Cash share rising; High outflow; Inflow spike
+1290,28,0.009281917120735873,18,28-9941,Linked to risky accounts; Inflow spike; New counterparties
+3564,28,0.009221274262582114,19,28-3564,New counterparties; Cash withdrawals; New account
+6550,28,0.00911578970331799,20,28-9941,Inflow spike; Funds from new accounts; Outflow spike
+3320,28,0.008965407711335445,21,28-3320,High outflow; Cash share rising; Above declared profile
+1355,28,0.008848070651777675,22,28-1355,Cash share rising; High outflow; Cash share
+3030,28,0.00842064596181752,23,28-3030,High-risk jurisdictions; Wire activity; Pass-through
+9912,28,0.0071304642282311315,24,28-9912,Cash share rising; High outflow; Cash share
+10359,28,0.0059505667964448,25,28-10359,High-risk jurisdictions; High inflow; Inflow spike
+9941,28,0.005666172787674551,26,28-9941,Linked to risky accounts; Wire activity; High outflow
+11104,28,0.005655326560925796,27,28-11104,Cash share rising; High outflow; Cash share
+6267,28,0.00519240274793857,28,28-6267,New counterparties; New account; Inflow spike
+11736,28,0.005117559309401621,29,28-11736,Linked to risky accounts; Inflow spike; High outflow
+12173,29,0.9999963450615947,0,29-12174,Linked to risky accounts; New counterparties; High-risk jurisdictions
+9175,29,0.9999892401140956,1,29-12174,Linked to risky accounts; Outflow spike; High-risk jurisdictions
+12165,29,0.9999436009234348,2,29-12165,Linked to risky accounts; Inflow spike; New counterparties
+6635,29,0.9997719944056246,3,29-6635,Linked to risky accounts; Inflow spike; High inflow
+12174,29,0.9946990155496315,4,29-12174,Linked to risky accounts; New counterparties; Inflow spike
+12172,29,0.9881296889840006,5,29-12172,High-risk jurisdictions; Inflow spike; New account
+12177,29,0.9371090816527783,6,29-12177,High-risk jurisdictions; Inflow spike; New account
+5355,29,0.8894530712093668,7,29-5355,Linked to risky accounts; Round amounts; Round-tripping
+5320,29,0.2886005369354521,8,29-5320,Inflow spike; Pass-through; New counterparties
+11049,29,0.24918617344594238,9,29-11049,Linked to risky accounts; Pass-through counterparties; High inflow
+3254,29,0.07404309930497063,10,29-3254,Round-tripping; Round amounts; Wire activity
+12122,29,0.06251447660575916,11,29-12122,High outflow; New counterparties; Outflow spike
+6574,29,0.040055757346938094,12,29-6574,Linked to risky accounts; High outflow; Inflow spike
+11587,29,0.02981944542970474,13,29-11587,Cash share rising; Cash share; Inflow spike
+5815,29,0.026161716363338822,14,29-5815,Linked to risky accounts; Pass-through counterparties; New account
+10503,29,0.025167723335076428,15,29-10503,New counterparties; Pass-through; Outflow spike
+8793,29,0.01916567001227751,16,29-8793,Linked to risky accounts; Pass-through; High inflow
+9461,29,0.016327476713744002,17,29-9461,New account; Inflow spike; High inflow
+10320,29,0.011305884102342255,18,29-10320,Inflow spike; Pass-through; New account
+12064,29,0.009898666772431052,19,29-12064,New counterparties; Inflow from other customers; Above declared profile
+1364,29,0.00718443168409285,20,29-1364,Cash share rising; High outflow; Inflow spike
+2772,29,0.006572487162032055,21,29-2772,Linked to risky accounts; nbr quick out max; Inflow spike
+6884,29,0.006506099773577086,22,29-6884,Cash share rising; High outflow; Cash share
+970,29,0.005817772755600174,23,29-970,High-risk jurisdictions; High inflow; Inflow spike
+6160,29,0.005320827616116117,24,29-6160,High inflow; Inflow spike; New counterparties
+9804,29,0.0031663162397792943,25,29-9804,High-risk jurisdictions; Inflow spike; New counterparties
+5498,29,0.0028218456766915803,26,29-5498,Linked to risky accounts; Outflow spike; High inflow
+7804,29,0.0018815896876433521,27,29-12064,Cash share rising; Linked to risky accounts; Outflow spike
+11534,29,0.0018629109071427701,28,29-11534,Unusual for peers; High-risk jurisdictions; High outflow
+4561,29,0.0018028006896003352,29,29-12174,Linked to risky accounts; Pass-through; High outflow
+12170,30,0.9999945918145394,0,30-12170,Linked to risky accounts; High-risk jurisdictions; New counterparties
+12171,30,0.999952930162407,1,30-12171,Linked to risky accounts; New counterparties; High-risk jurisdictions
+11571,30,0.9999406819087776,2,30-11571,Linked to risky accounts; Inflow spike; High inflow
+8477,30,0.9999344036756308,3,30-12184,Linked to risky accounts; New counterparties; Inflow spike
+12184,30,0.9999121582901984,4,30-12184,Linked to risky accounts; New counterparties; Inflow spike
+12024,30,0.9997752507408564,5,30-12184,Linked to risky accounts; New counterparties; Inflow spike
+543,30,0.9994488557006945,6,30-543,Linked to risky accounts; High-risk jurisdictions; New counterparties
+12176,30,0.999247135483919,7,30-12176,Unusual for peers; New counterparties; Cash withdrawals
+1741,30,0.9975687518227966,8,30-12181,Linked to risky accounts; Inflow spike; New counterparties
+2683,30,0.9909107123348128,9,30-2683,Linked to risky accounts; High-risk jurisdictions; Outflow spike
+9121,30,0.9802968729815712,10,30-12184,New counterparties; Linked to risky accounts; Inflow spike
+10520,30,0.9762709901728499,11,30-10520,Inflow spike; Linked to risky accounts; High inflow
+12185,30,0.941461629675201,12,30-12185,High-risk jurisdictions; Inflow spike; Wire activity
+3285,30,0.9270064746042627,13,30-3285,Inflow spike; New counterparties; Unusual for peers
+12181,30,0.9089598318264784,14,30-12181,Inflow spike; High inflow; New counterparties
+5139,30,0.24385225485199424,15,30-5139,New counterparties; New account; Many senders
+12175,30,0.13409416226763,16,30-12175,New counterparties; Pass-through; New account
+11996,30,0.08351903745593625,17,30-11996,Inflow spike; High outflow; Linked to risky accounts
+4019,30,0.07904542333380639,18,30-4019,Inflow spike; New counterparties; Pass-through
+2138,30,0.031603156653505805,19,30-11996,Round-tripping; Linked to risky accounts; Inflow spike
+10572,30,0.014404559939253216,20,30-10572,New counterparties; Pass-through; Many senders
+4221,30,0.011775054635652125,21,30-12145,Pass-through; Wire activity; Linked to risky accounts
+12112,30,0.011471182461486313,22,30-12112,High-risk jurisdictions; Inflow spike; New account
+4646,30,0.006246754143516374,23,30-4646,High outflow; Cash share rising; New counterparties
+7213,30,0.006178693369554161,24,30-7213,Cash share rising; Many credits; High outflow
+12145,30,0.005484466276835455,25,30-12145,High inflow; Linked to risky accounts; Inflow spike
+8566,30,0.0035872389667325013,26,30-8566,High inflow; Inflow spike; Unusual for peers
+523,30,0.0032715880702424193,27,30-523,Unusual for peers; High inflow; Many senders
+5411,30,0.002221293180487274,28,30-5411,High inflow; Inflow spike; Cash share rising
+8581,30,0.0020078873934660287,29,30-8581,Linked to risky accounts; Wire activity; New counterparties
+5329,31,0.9999918900249711,0,31-12179,Linked to risky accounts; New counterparties; Inflow spike
+12143,31,0.9999893134884729,1,31-12191,Linked to risky accounts; New counterparties; High inflow
+12178,31,0.999958337793082,2,31-12179,Linked to risky accounts; High inflow; New counterparties
+12183,31,0.9999278694681026,3,31-12183,Linked to risky accounts; Inflow spike; New counterparties
+12188,31,0.9997638526076498,4,31-12188,Linked to risky accounts; Inflow spike; High inflow
+11908,31,0.9996138952378247,5,31-12183,Linked to risky accounts; Inflow spike; High-risk jurisdictions
+12182,31,0.999543397556057,6,31-12183,Linked to risky accounts; Inflow spike; New counterparties
+11188,31,0.9993658008653422,7,31-12197,Inflow spike; High outflow; Cash share rising
+12191,31,0.999007027689191,8,31-12191,Linked to risky accounts; High inflow; Inflow spike
+2809,31,0.9974043571804554,9,31-2809,New counterparties; Unusual for peers; Above declared profile
+1188,31,0.9968076539547148,10,31-1188,Linked to risky accounts; New counterparties; Inflow spike
+12157,31,0.9952868241191574,11,31-12157,Linked to risky accounts; High outflow; Outflow spike
+1270,31,0.989206513931176,12,31-1270,Linked to risky accounts; New counterparties; Inflow spike
+8279,31,0.9855139463934594,13,31-8279,Cash share rising; Linked to risky accounts; Many credits
+12187,31,0.9853118149295685,14,31-12188,Linked to risky accounts; Inflow spike; High-risk jurisdictions
+12179,31,0.9799389924815076,15,31-12179,Linked to risky accounts; Inflow spike; High inflow
+10127,31,0.9675849243027074,16,31-10127,High-risk jurisdictions; Inflow spike; New counterparties
+5423,31,0.9605951778806572,17,31-8279,Linked to risky accounts; High inflow; Unusual for peers
+4391,31,0.9503469810592865,18,31-4391,Linked to risky accounts; Inflow spike; Unusual for peers
+6244,31,0.9357205787812802,19,31-6244,Cash share rising; Many credits; Linked to risky accounts
+12189,31,0.7452145235867086,20,31-12189,Inflow spike; Pass-through; New account
+6827,31,0.5351654930081978,21,31-12157,Linked to risky accounts; Inflow spike; High inflow
+2655,31,0.26733025885404366,22,31-2655,Cash share rising; High outflow; Wire activity
+12197,31,0.14235398661945875,23,31-12197,Linked to risky accounts; New counterparties; Pass-through counterparties
+6042,31,0.11953941446649592,24,31-6042,Inflow spike; Linked to risky accounts; New counterparties
+46,31,0.018202560414000778,25,31-12189,Linked to risky accounts; High outflow; Outflow spike
+3339,31,0.010065365900896468,26,31-3339,Cash withdrawals; Unusual for peers; High inflow
+5075,31,0.008753467258584625,27,31-5075,High outflow; Unusual for peers; Outflow spike
+11763,31,0.008693149140625796,28,31-11763,New counterparties; Pass-through; High inflow
+10530,31,0.00613202242009973,29,31-10530,High inflow; Unusual for peers; Inflow spike
+9115,32,0.9999642220466534,0,32-9115,Linked to risky accounts; Outflow spike; Pass-through
+12158,32,0.9998842395635404,1,32-12158,Linked to risky accounts; Inflow spike; New counterparties
+6198,32,0.9995787533787768,2,32-12180,Linked to risky accounts; High inflow; Inflow spike
+12164,32,0.9987905881934234,3,32-12164,High-risk jurisdictions; Inflow spike; Round amounts
+12192,32,0.9979848903937638,4,32-12192,Inflow spike; Linked to risky accounts; High inflow
+12180,32,0.9952365780293214,5,32-12180,Linked to risky accounts; Inflow spike; New counterparties
+866,32,0.7572057317974932,6,32-866,Linked to risky accounts; High inflow; Round amounts
+9912,32,0.6788391752643247,7,32-9912,Cash share rising; High outflow; High inflow
+11156,32,0.010384422496848978,8,32-11156,High-risk jurisdictions; Inflow spike; High inflow
+3126,32,0.006444972121850746,9,32-3126,Pass-through; Inflow spike; New counterparties
+10161,32,0.004543409821274619,10,32-12164,Linked to risky accounts; New counterparties; Inflow spike
+12167,32,0.004438166543009359,11,32-12167,Inflow spike; New counterparties; New account
+11238,32,0.004266588099518682,12,32-12158,Linked to risky accounts; New counterparties; High outflow
+12129,32,0.0032881615291285374,13,32-12129,Round amounts; New account; Wire activity
+8109,32,0.002454391165514427,14,32-8109,Pass-through; New counterparties; Inflow spike
+12194,32,0.00233036585999533,15,32-12194,Inflow spike; New counterparties; Pass-through
+11361,32,0.0022759894230097995,16,32-11361,Many credits; Cash intensive; Pass-through
+6351,32,0.002042139779595183,17,32-6351,High-risk jurisdictions; Inflow spike; High inflow
+6443,32,0.0019884971394950354,18,32-6443,Many credits; Cash intensive; High inflow
+11586,32,0.001928905919215445,19,32-11586,Unusual for peers; Pass-through counterparties; Above declared profile
+12125,32,0.0017204461913147243,20,32-12125,Linked to risky accounts; New counterparties; Inflow spike
+5774,32,0.0016508392352030412,21,32-9912,Linked to risky accounts; Funds from new accounts; Pass-through counterparties
+5441,32,0.0012957595659909705,22,32-5441,High-risk jurisdictions; Inflow spike; High inflow
+3857,32,0.0012205205021747234,23,32-3857,High-risk jurisdictions; Wire activity; New counterparties
+7822,32,0.0011481647177379887,24,32-9912,Linked to risky accounts; Wire activity; New counterparties
+6903,32,0.0010432285203246861,25,32-6903,Linked to risky accounts; Wire activity; New counterparties
+5603,32,0.0009033883540589482,26,32-5603,High inflow; Inflow spike; Above declared profile
+745,32,0.0009005551831464185,27,32-745,High-risk jurisdictions; Inflow spike; Round amounts
+10556,32,0.0008814047168724876,28,32-10556,Linked to risky accounts; High outflow; Cash share
+4841,32,0.0008021559203286655,29,32-4841,High inflow; Inflow spike; Unusual for peers
+12195,33,0.9999795589698073,0,33-12196,Linked to risky accounts; High inflow; Inflow spike
+12196,33,0.9999417388902294,1,33-12196,Linked to risky accounts; High inflow; New counterparties
+6884,33,0.9996567048558975,2,33-11611,Cash share rising; Many credits; Cash intensive
+12190,33,0.9981899136901606,3,33-12190,Inflow spike; Linked to risky accounts; High inflow
+12159,33,0.9419130341230804,4,33-12159,High-risk jurisdictions; Round-tripping; Inflow spike
+12193,33,0.9184436643758997,5,33-12193,Linked to risky accounts; Inflow spike; High inflow
+5355,33,0.8229042144477227,6,33-5355,Round-tripping; Linked to risky accounts; Inflow spike
+11711,33,0.4646065639321908,7,33-11711,Linked to risky accounts; Inflow spike; New counterparties
+8618,33,0.24490998503118774,8,33-11711,New counterparties; Inflow spike; Linked to risky accounts
+9998,33,0.12851664550369918,9,33-9998,Linked to risky accounts; Outflow spike; High inflow
+7140,33,0.11059437038927697,10,33-7140,Inflow spike; Unusual for peers; New counterparties
+5223,33,0.04764601642626653,11,33-5223,New account; High inflow; Cash share rising
+11611,33,0.03838240391343518,12,33-11611,Linked to risky accounts; Pass-through counterparties; Inflow spike
+9149,33,0.03686279924726657,13,33-9149,Inflow spike; High inflow; Pass-through counterparties
+9836,33,0.03182807957056296,14,33-9836,High-risk jurisdictions; Inflow spike; Round amounts
+9188,33,0.025401794078125765,15,33-9188,High inflow; Inflow spike; Cash share rising
+8292,33,0.024009888151888186,16,33-8292,New account; Pass-through; New counterparties
+10004,33,0.022038283039756964,17,33-10004,High-risk jurisdictions; High inflow; Inflow spike
+3584,33,0.01427891763539613,18,33-3584,Inflow spike; Unusual for peers; New counterparties
+12077,33,0.012804813894235984,19,33-12077,Inflow spike; Above declared profile; High inflow
+5498,33,0.009689190883540484,20,33-5498,Linked to risky accounts; Inflow spike; High inflow
+7507,33,0.009248587098587878,21,33-7507,Inflow spike; Unusual for peers; Round amounts
+8619,33,0.006076361976053351,22,33-11711,Linked to risky accounts; New counterparties; Pass-through counterparties
+4614,33,0.004989129380869746,23,33-4614,New counterparties; Inflow spike; Outflow spike
+8784,33,0.0044722181745224104,24,33-8784,High inflow; New account; Inflow spike
+11740,33,0.0044257534630541915,25,33-11740,High-risk jurisdictions; Inflow spike; New account
+2866,33,0.0037356677310530816,26,33-2866,High-risk jurisdictions; Inflow spike; New counterparties
+6267,33,0.0033964239132930835,27,33-6267,New account; Crypto off-ramp; Outflow spike
+7506,33,0.0032917516349556357,28,33-7506,High-risk jurisdictions; High inflow; Inflow spike
+11935,33,0.0032440037082869483,29,33-11935,Unusual for peers; High outflow; Above declared profile
+12181,34,0.9999683364003022,0,34-12181,Linked to risky accounts; Inflow spike; High inflow
+12165,34,0.9984051607436586,1,34-12165,Linked to risky accounts; High inflow; Inflow spike
+5124,34,0.9807240720497667,2,34-12165,Linked to risky accounts; Inflow spike; New counterparties
+1741,34,0.7071727281443365,3,34-12181,Linked to risky accounts; Outflow spike; Round-tripping
+3077,34,0.07920482727414306,4,34-3077,Linked to risky accounts; High inflow; High outflow
+7684,34,0.037627918824151674,5,34-7684,High outflow; New account; Pass-through
+12130,34,0.023569099828116356,6,34-12130,Linked to risky accounts; New counterparties; Inflow spike
+7053,34,0.014222897552727034,7,34-7053,Linked to risky accounts; Inflow spike; Round amounts
+5035,34,0.009776419668355673,8,34-5035,Unusual for peers; Above declared profile; High outflow
+7213,34,0.008533945761190266,9,34-7213,Cash share rising; High outflow; High inflow
+5942,34,0.007884388506749112,10,34-5942,Inflow spike; Unusual for peers; High inflow
+9279,34,0.00778396309171989,11,34-9279,Inflow spike; Above declared profile; High outflow
+11562,34,0.005523099550587574,12,34-11562,New counterparties; Many senders; Unusual for peers
+10527,34,0.00397560372342398,13,34-10527,Cash share rising; High inflow; Inflow spike
+2530,34,0.0031438642548580575,14,34-2530,Unusual for peers; High outflow; Above declared profile
+1655,34,0.003095142479504019,15,34-1655,Pass-through; Crypto off-ramp; High outflow
+1620,34,0.0030314478060287343,16,34-1620,Cash share rising; Unusual for peers; High inflow
+5815,34,0.0023089904028835936,17,34-5815,Linked to risky accounts; Outflow spike; New account
+10029,34,0.0016205630333394501,18,34-10029,Cash withdrawals; High inflow; Inflow spike
+3853,34,0.0015077637198222548,19,34-3853,Inflow spike; High inflow; Unusual for peers
+165,34,0.0014851017408077287,20,34-165,New counterparties; Inflow spike; New account
+9817,34,0.001152779736656948,21,34-9817,Unusual for peers; Inflow spike; High inflow
+9237,34,0.0010314797756521416,22,34-12165,Linked to risky accounts; High outflow; Wire activity
+2193,34,0.0009707586921458498,23,34-2193,High inflow; Inflow spike; Cash withdrawals
+8530,34,0.0009376942675552276,24,34-8530,Pass-through; Inflow spike; Round amounts
+11104,34,0.0009360359033860427,25,34-11104,Cash share rising; High outflow; High inflow
+7992,34,0.0008944740281113611,26,34-7992,Outflow spike; New counterparties; Linked to risky accounts
+8962,34,0.0008453149838902899,27,34-8962,Unusual for peers; High outflow; Above declared profile
+4589,34,0.0007720796688248977,28,34-4589,Linked to risky accounts; High outflow; Many debits
+10904,34,0.0006709613609707224,29,34-10904,High inflow; Pass-through; Outflow spike

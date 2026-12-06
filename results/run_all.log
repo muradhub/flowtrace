@@ -1,0 +1,96 @@
+2026-12-06 11:28:56,557 seed 100: simulated 2552385 transactions in 27s
+2026-12-06 11:29:19,761 seed 100: 223342 account-weeks, features in 51s
+2026-12-06 11:30:42,001 seed 100: trained detectors in 82s
+2026-12-06 11:30:43,174 seed 100 E1 detection at capacity: {'rules': 0.26, 'isolation_forest': 0.22, 'gbm': 1.0, 'gbm_network': 1.0}
+2026-12-06 11:32:13,052 seed 100 E2 done
+2026-12-06 11:32:33,164 seed 100 E3 done
+2026-12-06 11:34:09,894 seed 100 E4 done (6 min elapsed)
+2026-12-06 11:34:09,895 wrote e1_benchmark.csv (25 rows)
+2026-12-06 11:34:09,895 wrote e1_schemes.csv (108 rows)
+2026-12-06 11:34:09,907 wrote e2_generalisation.csv (32 rows)
+2026-12-06 11:34:09,907 wrote e3_label_bias.csv (3 rows)
+2026-12-06 11:34:09,907 wrote e4_ablation.csv (8 rows)
+2026-12-06 11:34:39,199 seed 101: simulated 2609184 transactions in 29s
+2026-12-06 11:35:11,425 seed 101: 223003 account-weeks, features in 62s
+2026-12-06 11:36:44,298 seed 101: trained detectors in 93s
+2026-12-06 11:36:46,658 seed 101 E1 detection at capacity: {'rules': 0.36, 'isolation_forest': 0.46, 'gbm': 1.0, 'gbm_network': 1.0}
+2026-12-06 11:38:49,789 seed 101 E2 done
+2026-12-06 11:39:11,325 seed 101 E3 done
+2026-12-06 11:40:10,099 seed 101 E4 done (12 min elapsed)
+2026-12-06 11:40:10,099 wrote e1_benchmark.csv (50 rows)
+2026-12-06 11:40:10,099 wrote e1_schemes.csv (220 rows)
+2026-12-06 11:40:10,114 wrote e2_generalisation.csv (64 rows)
+2026-12-06 11:40:10,117 wrote e3_label_bias.csv (6 rows)
+2026-12-06 11:40:10,117 wrote e4_ablation.csv (16 rows)
+2026-12-06 11:40:41,760 seed 102: simulated 2579079 transactions in 32s
+2026-12-06 11:41:07,388 seed 102: 222877 account-weeks, features in 57s
+2026-12-06 11:41:58,940 seed 102: trained detectors in 51s
+2026-12-06 11:41:59,824 seed 102 E1 detection at capacity: {'rules': 0.26, 'isolation_forest': 0.3, 'gbm': 1.0, 'gbm_network': 1.0}
+2026-12-06 11:43:03,224 seed 102 E2 done
+2026-12-06 11:43:29,747 seed 102 E3 done
+2026-12-06 11:44:18,878 seed 102 E4 done (16 min elapsed)
+2026-12-06 11:44:18,878 wrote e1_benchmark.csv (75 rows)
+2026-12-06 11:44:18,893 wrote e1_schemes.csv (328 rows)
+2026-12-06 11:44:18,893 wrote e2_generalisation.csv (96 rows)
+2026-12-06 11:44:18,893 wrote e3_label_bias.csv (9 rows)
+2026-12-06 11:44:18,893 wrote e4_ablation.csv (24 rows)
+2026-12-06 11:44:45,409 seed 103: simulated 2600371 transactions in 27s
+2026-12-06 11:57:03,123 seed 103: 223087 account-weeks, features in 26s
+2026-12-06 11:57:57,256 seed 103: trained detectors in 54s
+2026-12-06 11:57:58,182 seed 103 E1 detection at capacity: {'rules': 0.34, 'isolation_forest': 0.22, 'gbm': 0.94, 'gbm_network': 0.94}
+2026-12-06 11:59:05,442 seed 103 E2 done
+2026-12-06 11:59:19,462 seed 103 E3 done
+2026-12-06 12:00:31,642 seed 103 E4 done (4 min elapsed)
+2026-12-06 12:00:31,657 wrote e1_benchmark.csv (100 rows)
+2026-12-06 12:00:31,657 wrote e1_schemes.csv (456 rows)
+2026-12-06 12:00:31,657 wrote e2_generalisation.csv (128 rows)
+2026-12-06 12:00:31,657 wrote e3_label_bias.csv (12 rows)
+2026-12-06 12:00:31,676 wrote e4_ablation.csv (32 rows)
+2026-12-06 12:01:01,992 seed 104: simulated 2538647 transactions in 27s
+2026-12-06 12:01:24,263 seed 104: 222360 account-weeks, features in 49s
+2026-12-06 12:02:02,067 seed 104: trained detectors in 38s
+2026-12-06 12:02:02,979 seed 104 E1 detection at capacity: {'rules': 0.47, 'isolation_forest': 0.38, 'gbm': 1.0, 'gbm_network': 0.94}
+2026-12-06 12:03:05,393 seed 104 E2 done
+2026-12-06 12:03:18,799 seed 104 E3 done
+2026-12-06 12:04:12,361 seed 104 E4 done (4 min elapsed)
+2026-12-06 12:04:12,377 wrote e1_benchmark.csv (125 rows)
+2026-12-06 12:04:12,377 wrote e1_schemes.csv (584 rows)
+2026-12-06 12:04:12,377 wrote e2_generalisation.csv (160 rows)
+2026-12-06 12:04:12,377 wrote e3_label_bias.csv (15 rows)
+2026-12-06 12:04:12,393 wrote e4_ablation.csv (40 rows)
+2026-12-06 12:04:42,390 seed 105: simulated 2585249 transactions in 27s
+2026-12-06 12:05:05,598 seed 105: 223324 account-weeks, features in 50s
+2026-12-06 12:06:02,198 seed 105: trained detectors in 57s
+2026-12-06 12:06:03,169 seed 105 E1 detection at capacity: {'rules': 0.42, 'isolation_forest': 0.44, 'gbm': 0.97, 'gbm_network': 0.94}
+2026-12-06 12:07:07,310 seed 105 E2 done
+2026-12-06 12:07:29,372 seed 105 E3 done
+2026-12-06 12:08:37,759 seed 105 E4 done (4 min elapsed)
+2026-12-06 12:08:37,768 wrote e1_benchmark.csv (150 rows)
+2026-12-06 12:08:37,774 wrote e1_schemes.csv (728 rows)
+2026-12-06 12:08:37,777 wrote e2_generalisation.csv (192 rows)
+2026-12-06 12:08:37,782 wrote e3_label_bias.csv (18 rows)
+2026-12-06 12:08:37,786 wrote e4_ablation.csv (48 rows)
+2026-12-06 12:09:06,532 seed 106: simulated 2593218 transactions in 26s
+2026-12-06 12:09:30,297 seed 106: 222937 account-weeks, features in 49s
+2026-12-06 12:09:57,541 seed 106: trained detectors in 27s
+2026-12-06 12:09:58,398 seed 106 E1 detection at capacity: {'rules': 0.46, 'isolation_forest': 0.29, 'gbm': 1.0, 'gbm_network': 1.0}
+2026-12-06 12:10:54,410 seed 106 E2 done
+2026-12-06 12:11:10,238 seed 106 E3 done
+2026-12-06 12:12:11,679 seed 106 E4 done (4 min elapsed)
+2026-12-06 12:12:11,695 wrote e1_benchmark.csv (175 rows)
+2026-12-06 12:12:11,695 wrote e1_schemes.csv (824 rows)
+2026-12-06 12:12:11,711 wrote e2_generalisation.csv (224 rows)
+2026-12-06 12:12:11,711 wrote e3_label_bias.csv (21 rows)
+2026-12-06 12:12:11,711 wrote e4_ablation.csv (56 rows)
+2026-12-06 12:12:41,560 seed 107: simulated 2561030 transactions in 26s
+2026-12-06 12:13:03,503 seed 107: 223845 account-weeks, features in 48s
+2026-12-06 12:13:59,003 seed 107: trained detectors in 55s
+2026-12-06 12:13:59,920 seed 107 E1 detection at capacity: {'rules': 0.5, 'isolation_forest': 0.35, 'gbm': 1.0, 'gbm_network': 1.0}
+2026-12-06 12:14:59,963 seed 107 E2 done
+2026-12-06 12:15:21,585 seed 107 E3 done
+2026-12-06 12:16:26,213 seed 107 E4 done (4 min elapsed)
+2026-12-06 12:16:26,226 wrote e1_benchmark.csv (200 rows)
+2026-12-06 12:16:26,232 wrote e1_schemes.csv (928 rows)
+2026-12-06 12:16:26,236 wrote e2_generalisation.csv (256 rows)
+2026-12-06 12:16:26,240 wrote e3_label_bias.csv (24 rows)
+2026-12-06 12:16:26,242 wrote e4_ablation.csv (64 rows)
