@@ -47,8 +47,13 @@ def group_cases(alerts: pd.DataFrame, links: pd.DataFrame) -> pd.DataFrame:
     the same collector are one investigation. ``links`` is the trailing-window table of
     money exchanged between internal accounts (``account_id, cp, week, amount``).
     """
+    alerts_by_week = alerts.groupby("week")
+    if not alerts_by_week.ngroups:
+        return alerts.assign(case_id=pd.Series(dtype=str))
+
+    link_rows_by_week = links.groupby("week", sort=False).indices
     out = []
-    for week, grp in alerts.groupby("week"):
+    for week, grp in alerts_by_week:
         accs = grp["account_id"].to_numpy()
         parent = {int(a): int(a) for a in accs}
 
@@ -58,15 +63,16 @@ def group_cases(alerts: pd.DataFrame, links: pd.DataFrame) -> pd.DataFrame:
                 x = parent[x]
             return x
 
-        lk = links[(links["week"] == week) & links["account_id"].isin(accs) & links["cp"].isin(accs)]
-        for a, b in zip(lk["account_id"].to_numpy(), lk["cp"].to_numpy(), strict=True):
-            ra, rb = find(int(a)), find(int(b))
-            if ra != rb:
-                parent[ra] = rb
+        rows = link_rows_by_week.get(week)
+        if rows is not None:
+            weekly_links = links.iloc[rows]
+            linked_alerts = weekly_links[weekly_links["account_id"].isin(accs) & weekly_links["cp"].isin(accs)]
+            for a, b in linked_alerts[["account_id", "cp"]].itertuples(index=False, name=None):
+                ra, rb = find(int(a)), find(int(b))
+                if ra != rb:
+                    parent[ra] = rb
         roots = np.array([find(int(a)) for a in accs])
         g = grp.assign(case_root=roots)
         g["case_id"] = g["week"].astype(str) + "-" + g["case_root"].astype(str)
         out.append(g.drop(columns="case_root"))
-    if not out:
-        return alerts.assign(case_id=pd.Series(dtype=str))
     return pd.concat(out, ignore_index=True)
