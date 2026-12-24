@@ -38,6 +38,16 @@ def test_group_cases_links_accounts():
     assert cases["case_id"].nunique() == 3
 
 
+def test_group_cases_preserves_link_order_with_interleaved_weeks():
+    alerts = _scores([(1, 5, 1.0), (2, 5, 1.0), (3, 5, 1.0), (1, 6, 1.0), (2, 6, 1.0)])
+    links = pd.DataFrame(
+        {"account_id": [1, 1, 2], "cp": [2, 3, 3], "week": [5, 6, 5]},
+        index=[7, 7, 4],
+    )
+    cases = group_cases(alerts, links)
+    assert cases["case_id"].tolist() == ["5-3", "5-3", "5-3", "6-1", "6-2"]
+
+
 @pytest.fixture
 def truth():
     schemes = pd.DataFrame({"scheme_id": [0, 1, 2], "typology": ["cycle", "fan_out", "cycle"],
